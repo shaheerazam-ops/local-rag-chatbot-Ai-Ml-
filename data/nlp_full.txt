@@ -1,0 +1,19 @@
+Natural Language Processing (NLP) is a branch of Artificial Intelligence that focuses on enabling machines to understand, interpret, and generate human language.
+
+Tokenization is the process of splitting text into smaller units such as words, subwords, or characters. It is the first step in most NLP pipelines.
+
+Stop words are common words such as "is", "the", and "and" that are often removed during text processing because they carry little semantic meaning.
+
+Stemming reduces words to their root form by chopping off suffixes, while lemmatization reduces words to their dictionary form using linguistic rules.
+
+Word embeddings are dense vector representations of words that capture semantic relationships. Examples include Word2Vec, GloVe, and FastText.
+
+TF-IDF (Term Frequency–Inverse Document Frequency) is a statistical method used to evaluate how important a word is in a document relative to a collection of documents.
+
+Sentiment analysis determines the emotional tone of a text, such as positive, negative, or neutral. It is widely used in social media monitoring and customer feedback analysis.
+
+Named Entity Recognition (NER) identifies and classifies entities in text such as people, organizations, locations, and dates.
+
+Language models predict the probability of a sequence of words and are used in applications like autocomplete, translation, and chatbots.
+
+Modern NLP systems rely heavily on transformer architectures, which allow models to understand context better than traditional statistical methods.

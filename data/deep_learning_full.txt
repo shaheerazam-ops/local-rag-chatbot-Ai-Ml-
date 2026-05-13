@@ -1,0 +1,19 @@
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to automatically learn representations from data. It is especially powerful for image, text, and speech processing tasks.
+
+A neural network consists of layers of interconnected nodes called neurons. Each neuron receives inputs, applies weights, and passes the result through an activation function.
+
+Activation functions introduce non-linearity into neural networks. Common activation functions include ReLU (Rectified Linear Unit), Sigmoid, and Tanh. ReLU is widely used because it reduces the vanishing gradient problem.
+
+Convolutional Neural Networks (CNNs) are designed for image data. They use convolutional layers to detect features like edges, textures, and shapes. CNNs are widely used in facial recognition, medical imaging, and object detection.
+
+Recurrent Neural Networks (RNNs) are designed for sequential data such as time series or natural language. They maintain memory of previous inputs, making them useful for language modeling and speech recognition.
+
+Long Short-Term Memory networks (LSTMs) are an improved version of RNNs that solve the vanishing gradient problem and can capture long-term dependencies in sequences.
+
+Transformers are a modern architecture that relies on self-attention mechanisms instead of recurrence. They process entire sequences in parallel and are the foundation of large language models like GPT.
+
+Self-attention allows models to weigh the importance of different words in a sentence when making predictions. This helps understand context more effectively.
+
+Backpropagation is the algorithm used to train neural networks by computing gradients of the loss function and updating weights using optimization methods like gradient descent.
+
+Dropout is a regularization technique where random neurons are ignored during training to prevent overfitting and improve generalization.

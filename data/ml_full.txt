@@ -1,0 +1,19 @@
+Machine Learning is a subfield of Artificial Intelligence that focuses on building systems that learn patterns from data rather than following explicitly programmed rules. It is widely used in prediction, classification, recommendation systems, and anomaly detection.
+
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled datasets where the model learns a mapping from inputs to outputs. Examples include spam detection and house price prediction.
+
+Unsupervised learning deals with unlabeled data. The goal is to discover hidden structures in the data such as clusters or patterns. Common techniques include K-Means clustering, hierarchical clustering, and Principal Component Analysis (PCA).
+
+Reinforcement learning is based on an agent interacting with an environment and learning through rewards and penalties. It is widely used in robotics, game playing, and autonomous systems like self-driving cars.
+
+Overfitting occurs when a model performs very well on training data but poorly on unseen data. This happens when the model memorizes noise instead of learning general patterns. Techniques like dropout, regularization, and cross-validation help reduce overfitting.
+
+Underfitting happens when a model is too simple to capture underlying patterns in the data. It results in poor performance on both training and test datasets. Increasing model complexity or adding features can help reduce underfitting.
+
+Gradient Descent is an optimization algorithm used to minimize the loss function by iteratively adjusting model parameters. Variants include Stochastic Gradient Descent (SGD), Mini-batch Gradient Descent, and Adam optimizer.
+
+A loss function measures the difference between predicted values and actual values. Common loss functions include Mean Squared Error for regression and Cross-Entropy Loss for classification tasks.
+
+Bias and variance are two sources of error in machine learning models. High bias leads to underfitting, while high variance leads to overfitting. The goal is to find a balance between both.
+
+Feature engineering is the process of selecting, transforming, or creating input variables to improve model performance. Good feature engineering often has a bigger impact than choosing a complex model.
